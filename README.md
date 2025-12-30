@@ -30,6 +30,18 @@ npm run dev
 npm run build
 ```
 
+## Deploy lên Render
+
+Xem file [DEPLOY.md](./DEPLOY.md) để biết hướng dẫn chi tiết deploy lên Render.
+
+Tóm tắt:
+1. Push code lên GitHub/GitLab
+2. Tạo Static Site trên Render
+3. Kết nối repository
+4. Build Command: `npm install && npm run build`
+5. Publish Directory: `dist`
+6. Deploy!
+
 ## Các câu hỏi
 
 1. Anh thấy em có những ưu điểm gì, nhược điểm gì?
